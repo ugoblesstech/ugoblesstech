@@ -46,7 +46,10 @@ Developed and deployed a public-facing website for an international foundation. 
 **Deployment:** Cloudflare Workers.
 
 ### 2. OSCOEXPRESS
+
 **Status:** Functional Prototype
+
+**Source Code:** [View OSCOEXPRESS on GitHub](https://github.com/ugoblesstech/oscoexpress)
 
 A logistics and delivery management platform designed for estate-based operations. The concept focuses on customer information, pickup coordination, delivery management and communication.
 
