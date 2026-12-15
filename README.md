@@ -1,76 +1,89 @@
 
 # Hello, I'm Ofim Lucky Ugo 👋
 
-### Technology & Operations Professional | Digital Transformation | AI & Workflow Automation
+### Technology & Operations Professional | Digital Transformation | Web Development | AI & Workflow Automation
 
 I build practical digital solutions that help organisations improve operations, automate repetitive processes and manage information more effectively.
 
-My background combines business operations, project coordination and hands-on technology development.
+My professional background combines business operations, project coordination, administration and hands-on technology development. I am particularly interested in using technology to solve everyday organisational problems.
 
 ## 👨‍💻 About Me
 
-- Interested in building technology solutions that solve real-world problems.
-- Developing web applications and digital management systems.
-- Working with workflow automation and AI-assisted development.
-- Experienced in business operations, project coordination and process improvement.
-- Currently studying AWS Cloud Practitioner Essentials.
+- Building practical digital solutions and web applications.
+- Exploring AI-powered systems and business process automation.
+- Interested in digital transformation and technology operations.
+- Experienced in administration, project coordination and team management.
+- Currently developing my skills in full-stack development and cloud computing.
 - Based in Lagos, Nigeria.
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies & Tools I Work With
 
 **Programming:** JavaScript, Python, SQL, HTML, CSS
 
 **Frontend Development:** React, Next.js, Tailwind CSS
 
-**Database & Backend:** Supabase, PostgreSQL fundamentals, API integration
+**Database & Backend:** Supabase, PostgreSQL, API integration
 
-**Automation:** Zapier, Make, Google Apps Script, n8n
+**Workflow Automation:** Zapier, Make, Google Apps Script, n8n
 
 **Development Tools:** Git, GitHub, VS Code
 
-**AI Tools:** ChatGPT, Claude, Replit
+**AI Development Tools:** ChatGPT, Claude, Replit
+
+*My experience varies across these technologies, and I continue to develop my practical skills through projects and structured learning.*
 
 ## 🚀 Featured Projects
 
 ### 1. AHAVAH International Foundation
-**Status:** Completed
+**Status:** Completed | Live Website
 
-Developed and deployed a public-facing organisational website using Next.js and JavaScript. Production deployment on Cloudflare Workers.
+Developed and deployed a public-facing website for an international foundation. The website supports organisational information, programme updates and online engagement.
+
+**Technology:** React, JavaScript, Cloudflare Workers.
 
 ### 2. OSCOEXPRESS
 **Status:** Functional Prototype
 
-A logistics and delivery management platform concept designed for estate-based ordering and dispatch.
+A logistics and delivery management platform designed for estate-based operations. The concept focuses on customer information, pickup coordination, delivery management and communication.
 
 ### 3. UGOBLESS Workflow
 **Status:** Functional Prototype
 
-A workforce attendance and monitoring solution designed to support employee management and attendance tracking.
+A workforce attendance and monitoring solution designed to help organisations manage attendance records and improve workforce administration.
 
 ### 4. OpenDoors Connect
 **Status:** In Development
 
-A digital engagement platform for registration, member management, requests, communications and follow-up.
+A digital engagement and management platform designed to support visitor registration, member information management, prayer requests, communication and follow-up workflows.
 
 ### 5. OpenWorship AI
 **Status:** In Development
 
-An AI-enabled presentation solution designed to support live presentations and streaming.
+An AI-enabled presentation solution designed to support live service presentations and streaming. Current development focuses on the backend.
 
-## 📚 Currently Learning
+## 📚 Current Learning
 
-- AWS Cloud Practitioner Essentials
-- Cloud Computing
-- Full-Stack Development
-- AI Agents and Workflow Automation
-- Database Design and Application Development
+- AWS Cloud Practitioner Essentials – AWS Training and Certification.
+- Cloud Computing.
+- Full-Stack Web Development.
+- AI Agents and Workflow Automation.
+- Database Design and Application Development.
 
-## 🤝 Let's Connect
+## 🤝 Professional Interests
+
+- Technology Operations
+- Digital Transformation
+- Business Process Improvement
+- Workflow Automation
+- Web Application Development
+- AI-Powered Systems
+- Technical Project Coordination
+
+## 📬 Let's Connect
 
 - **LinkedIn:** https://www.linkedin.com/in/ofim-lucky-ugo-950338133/
 - **GitHub:** https://github.com/ugoblesstech
-- **Portfolio:** https://ofimluckyugo.com
 
 ---
 
-*Building practical technology solutions. Learning continuously. Solving real problems.*
+*Building practical solutions. Learning continuously. Solving real-world problems.*
