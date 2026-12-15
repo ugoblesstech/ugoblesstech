@@ -53,10 +53,13 @@ Developed and deployed a public-facing website for an international foundation. 
 
 A logistics and delivery management platform designed for estate-based operations. The concept focuses on customer information, pickup coordination, delivery management and communication.
 
-### 3. UGOBLESS Workflow
+### 3. UGOBLESS ClientFlow
+
 **Status:** Functional Prototype
 
-A workforce attendance and monitoring solution designed to help organisations manage attendance records and improve workforce administration.
+**Source Code:** [View UGOBLESS ClientFlow on GitHub](https://github.com/ugoblesstech/ugobless-clientflow)
+
+A customer relationship management (CRM) and automated follow-up platform designed to help businesses organise customer information, manage relationships and streamline follow-up processes.
 
 ### 4. OpenDoors Connect
 **Status:** In Development
