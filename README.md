@@ -37,9 +37,13 @@ My professional background combines business operations, project coordination, a
 ### 1. AHAVAH International Foundation
 **Status:** Completed | Live Website
 
+**Live Website:** [Visit AHAVAH International Foundation](https://www.ahavahinternationalfoundation.org/)
+
 Developed and deployed a public-facing website for an international foundation. The website supports organisational information, programme updates and online engagement.
 
 **Technology:** React, JavaScript, Cloudflare Workers.
+
+**Deployment:** Cloudflare Workers.
 
 ### 2. OSCOEXPRESS
 **Status:** Functional Prototype
