@@ -28,7 +28,7 @@ My professional background combines business operations, project coordination, a
 
 **Development Tools:** Git, GitHub, VS Code
 
-**AI Development Tools:** ChatGPT, Claude, Replit
+**AI Development Tools:** ChatGPT, Claude, Replit, Lovable
 
 *My experience varies across these technologies, and I continue to develop my practical skills through projects and structured learning.*
 
